@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Dataset files
+dataset/raw/
+dataset/processed/
+
+# Model checkpoints
+models/*.pth
+models/*.pt
+
+# Generated raster outputs
+outputs/predictions/*.tif
+outputs/flood_maps/*.tif
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
