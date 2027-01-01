@@ -60,7 +60,8 @@ FloodScope explores how deep learning and geospatial technologies can help ident
 
 ## 5. Project Workflow
 
-<img width="1238" height="2628" alt="image" src="https://github.com/user-attachments/assets/3e4d0a74-eec5-4d86-bc23-3f9185fe12ba" />
+<img width="1238" height="2628" alt="workflow" src="https://github.com/user-attachments/assets/c9b1d3e9-36c7-4144-864c-2feab55ae53f" />
+
 
 
 ## 6. Model Development
@@ -141,13 +142,13 @@ The FloodScope dashboard provides:
 Activate the Conda environment:
 
 ```bash
-conda activate floodscope
+conda activate FloodScope
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd /d "C:\Data science teks\Projects\FloodScope"
+cd /d "C:\FloodScope"
 ```
 
 Launch the application:
@@ -192,6 +193,7 @@ FloodScope/
 ├── app.py
 ├── README.md
 └── requirements.txt
+└── workflow.png
 ```
 
 ## 11. Installation
