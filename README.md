@@ -60,7 +60,7 @@ FloodScope explores how deep learning and geospatial technologies can help ident
 
 ## 5. Project Workflow
 
-<img width="1238" height="2628" alt="workflow" src="https://github.com/user-attachments/assets/c9b1d3e9-36c7-4144-864c-2feab55ae53f" />
+![Workflow diagram](workflow.png)
 
 
 
